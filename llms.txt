@@ -20,6 +20,8 @@ Cartography](https://www.gov.pl/web/gugik) including:
   coordinates
 - [3D models of
   buildings](https://www.geoportal.gov.pl/pl/dane/inne-dane/modele-3d-budynkow/)
+- [Real Estate Price
+  Registry](https://www.geoportal.gov.pl/pl/dane/rejestr-cen-nieruchomosci-rcn/)
 - Various digital elevation models as:
   - [Digital terrain
     model](https://www.geoportal.gov.pl/pl/dane/numeryczny-model-terenu-nmt/)
@@ -45,6 +47,7 @@ function.
 | [`borders_get()`](https://kadyb.github.io/rgugik/reference/borders_get.md), [`borders_download()`](https://kadyb.github.io/rgugik/reference/borders_download.md) | type | State Register of Borders | Państwowy Rejestr Granic |
 | [`parcel_get()`](https://kadyb.github.io/rgugik/reference/parcel_get.md) | parcel ID, coordinates | Location of cadastral parcels | Lokalizacja działek katastralnych |
 | [`models3D_download()`](https://kadyb.github.io/rgugik/reference/models3D_download.md) | county | 3D models of buildings | Modele 3D budynków |
+| [`rcn_download()`](https://kadyb.github.io/rgugik/reference/rcn_download.md) | county | Real Estate Price Registry | Rejestr Cen Nieruchomości |
 | [`DEM_request()`](https://kadyb.github.io/rgugik/reference/DEM_request.md), [`tile_download()`](https://kadyb.github.io/rgugik/reference/tile_download.md) | geometry | Digital elevation models | Cyfrowe modele wysokościowe |
 
 There are the additional functions for obtaining digital terrain model:
@@ -110,7 +113,7 @@ req_df = req_df[req_df$year == 2001, ]
 
 # print metadata
 t(req_df)
-#>             31                                                                              
+#>             30                                                                              
 #> sheetID     "N-33-130-D-b-2-3"                                                              
 #> year        "2001"                                                                          
 #> resolution  "1"                                                                             

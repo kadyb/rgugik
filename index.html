@@ -73,6 +73,7 @@
 <li><a href="https://www.geoportal.gov.pl/pl/dane/ewidencja-gruntow-i-budynkow-egib/" class="external-link">Land and Building Registers</a></li>
 <li>Location (geometry) of cadastral parcels using TERYT (parcel ID) or coordinates</li>
 <li><a href="https://www.geoportal.gov.pl/pl/dane/inne-dane/modele-3d-budynkow/" class="external-link">3D models of buildings</a></li>
+<li><a href="https://www.geoportal.gov.pl/pl/dane/rejestr-cen-nieruchomosci-rcn/" class="external-link">Real Estate Price Registry</a></li>
 <li>Various digital elevation models as:
 <ul>
 <li><a href="https://www.geoportal.gov.pl/pl/dane/numeryczny-model-terenu-nmt/" class="external-link">Digital terrain model</a></li>
@@ -156,6 +157,12 @@
 <td align="left">Modele 3D budynków</td>
 </tr>
 <tr>
+<td align="left"><code><a href="reference/rcn_download.html">rcn_download()</a></code></td>
+<td align="left">county</td>
+<td align="left">Real Estate Price Registry</td>
+<td align="left">Rejestr Cen Nieruchomości</td>
+</tr>
+<tr>
 <td align="left">
 <code><a href="reference/DEM_request.html">DEM_request()</a></code>, <code><a href="reference/tile_download.html">tile_download()</a></code>
 </td>
@@ -221,7 +228,7 @@
 <span></span>
 <span><span class="co"># print metadata</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/base/t.html" class="external-link">t</a></span><span class="op">(</span><span class="va">req_df</span><span class="op">)</span></span>
-<span><span class="co">#&gt;             31                                                                              </span></span>
+<span><span class="co">#&gt;             30                                                                              </span></span>
 <span><span class="co">#&gt; sheetID     "N-33-130-D-b-2-3"                                                              </span></span>
 <span><span class="co">#&gt; year        "2001"                                                                          </span></span>
 <span><span class="co">#&gt; resolution  "1"                                                                             </span></span>
@@ -240,7 +247,7 @@
 <span></span>
 <span><span class="va">img</span> <span class="op">=</span> <span class="fu"><a href="https://r-spatial.github.io/stars/reference/read_stars.html" class="external-link">read_stars</a></span><span class="op">(</span><span class="st">"41_3756_N-33-130-D-b-2-3.tif"</span><span class="op">)</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/graphics/plot.default.html" class="external-link">plot</a></span><span class="op">(</span><span class="fu"><a href="https://r-spatial.github.io/stars/reference/st_rgb.html" class="external-link">st_rgb</a></span><span class="op">(</span><span class="va">img</span><span class="op">)</span>, main <span class="op">=</span> <span class="cn">NULL</span><span class="op">)</span></span></code></pre></div>
-<p><img src="reference/figures/README-f1-1.png" width="100%"></p>
+<p><img src="reference/figures/README-f1-1.png" alt="" width="100%"></p>
 </div>
 <div class="section level3">
 <h3 id="administrative-boundaries">Administrative boundaries<a class="anchor" aria-label="anchor" href="#administrative-boundaries"></a>
@@ -254,7 +261,7 @@
 <span><span class="va">counties</span> <span class="op">=</span> <span class="va">counties</span><span class="op">[</span><span class="fu"><a href="https://rdrr.io/r/base/substr.html" class="external-link">substr</a></span><span class="op">(</span><span class="va">counties</span><span class="op">$</span><span class="va">TERYT</span>, <span class="fl">1</span>, <span class="fl">2</span><span class="op">)</span> <span class="op">==</span> <span class="st">"16"</span>, <span class="st">"TERYT"</span><span class="op">]</span></span>
 <span><span class="va">counties_geom</span> <span class="op">=</span> <span class="fu"><a href="reference/borders_get.html">borders_get</a></span><span class="op">(</span>TERYT <span class="op">=</span> <span class="va">counties</span><span class="op">)</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/graphics/plot.default.html" class="external-link">plot</a></span><span class="op">(</span><span class="fu"><a href="https://r-spatial.github.io/sf/reference/st_geometry.html" class="external-link">st_geometry</a></span><span class="op">(</span><span class="va">counties_geom</span><span class="op">)</span>, main <span class="op">=</span> <span class="st">"Opolskie"</span><span class="op">)</span></span></code></pre></div>
-<p><img src="reference/figures/README-f2-1.png" width="100%"></p>
+<p><img src="reference/figures/README-f2-1.png" alt="" width="100%"></p>
 </div>
 <div class="section level3">
 <h3 id="vignettes">Vignettes<a class="anchor" aria-label="anchor" href="#vignettes"></a>
