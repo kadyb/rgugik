@@ -34,6 +34,7 @@ knitr::opts_chunk$set(
   - [Land and Building Registers](https://www.geoportal.gov.pl/pl/dane/ewidencja-gruntow-i-budynkow-egib/)
   - Location (geometry) of cadastral parcels using TERYT (parcel ID) or coordinates
   - [3D models of buildings](https://www.geoportal.gov.pl/pl/dane/inne-dane/modele-3d-budynkow/)
+  - [Real Estate Price Registry](https://www.geoportal.gov.pl/pl/dane/rejestr-cen-nieruchomosci-rcn/)
   - Various digital elevation models as:
     - [Digital terrain model](https://www.geoportal.gov.pl/pl/dane/numeryczny-model-terenu-nmt/)
     - [Digital surface model](https://www.geoportal.gov.pl/pl/dane/numeryczny-model-pokrycia-terenu-nmpt/)
@@ -53,6 +54,7 @@ ds_pl = c("Ortofotomapa",
           "Państwowy Rejestr Granic",
           "Lokalizacja działek katastralnych",
           "Modele 3D budynków",
+          "Rejestr Cen Nieruchomości",
           "Cyfrowe modele wysokościowe")
 
 ds_en = c("Orthophotomap",
@@ -64,6 +66,7 @@ ds_en = c("Orthophotomap",
           "State Register of Borders",
           "Location of cadastral parcels",
           "3D models of buildings",
+          "Real Estate Price Registry",
           "Digital elevation models")
 
 fun = c("`ortho_request()`, `tile_download()`",
@@ -75,6 +78,7 @@ fun = c("`ortho_request()`, `tile_download()`",
         "`borders_get()`, `borders_download()`",
         "`parcel_get()`",
         "`models3D_download()`",
+        "`rcn_download()`",
         "`DEM_request()`, `tile_download()`")
 
 input = c("geometry",
@@ -85,6 +89,7 @@ input = c("geometry",
           "type",
           "type",
           "parcel ID, coordinates",
+          "county",
           "county",
           "geometry")
 
