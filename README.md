@@ -34,6 +34,8 @@ Cartography](https://www.gov.pl/web/gugik) including:
   coordinates
 - [3D models of
   buildings](https://www.geoportal.gov.pl/pl/dane/inne-dane/modele-3d-budynkow/)
+- [Real Estate Price
+  Registry](https://www.geoportal.gov.pl/pl/dane/rejestr-cen-nieruchomosci-rcn/)
 - Various digital elevation models as:
   - [Digital terrain
     model](https://www.geoportal.gov.pl/pl/dane/numeryczny-model-terenu-nmt/)
@@ -58,6 +60,7 @@ It is also possible to geocode addresses or objects using the
 | `borders_get()`, `borders_download()` | type | State Register of Borders | Państwowy Rejestr Granic |
 | `parcel_get()` | parcel ID, coordinates | Location of cadastral parcels | Lokalizacja działek katastralnych |
 | `models3D_download()` | county | 3D models of buildings | Modele 3D budynków |
+| `rcn_download()` | county | Real Estate Price Registry | Rejestr Cen Nieruchomości |
 | `DEM_request()`, `tile_download()` | geometry | Digital elevation models | Cyfrowe modele wysokościowe |
 
 There are the additional functions for obtaining digital terrain model:
@@ -115,7 +118,7 @@ req_df = req_df[req_df$year == 2001, ]
 
 # print metadata
 t(req_df)
-#>             31                                                                              
+#>             30                                                                              
 #> sheetID     "N-33-130-D-b-2-3"                                                              
 #> year        "2001"                                                                          
 #> resolution  "1"                                                                             
@@ -136,7 +139,7 @@ img = read_stars("41_3756_N-33-130-D-b-2-3.tif")
 plot(st_rgb(img), main = NULL)
 ```
 
-<img src="man/figures/README-f1-1.png" width="100%" />
+<img src="man/figures/README-f1-1.png" alt="" width="100%" />
 
 ### Administrative boundaries
 
@@ -151,7 +154,7 @@ counties_geom = borders_get(TERYT = counties)
 plot(st_geometry(counties_geom), main = "Opolskie")
 ```
 
-<img src="man/figures/README-f2-1.png" width="100%" />
+<img src="man/figures/README-f2-1.png" alt="" width="100%" />
 
 ### Vignettes
 
