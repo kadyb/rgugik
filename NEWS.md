@@ -5,6 +5,9 @@ object.
 
 * Updated the `county_names` dataset.
 
+* New `rcn_download()` function for downloading data from the Real Estate Price
+Registry (*Rejestr Cen Nieruchomości*)
+
 # rgugik 0.4.2
 
 * Fixed "*Error in if (nrow(output) == 1000) { : argument is of length zero*"
